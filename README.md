@@ -18,6 +18,12 @@ I worked on Settings Sync, from adding a storage backend to giving users control
 ## GitHub activity
 
 <p align="center">
-  <img width="54%" alt="GitHub activity for happut" src="https://github-stats-extended.vercel.app/api?username=happut&amp;show_icons=true&amp;hide_rank=true&amp;theme=transparent">
-  <img width="41%" alt="Top languages in happut's repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=happut&amp;layout=compact&amp;theme=transparent">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=happut&amp;hide_rank=true&amp;show_icons=true&amp;hide_title=true&amp;hide_border=true&amp;theme=transparent&amp;text_color=c9d1d9&amp;icon_color=58a6ff">
+    <img width="44%" alt="GitHub activity for happut" src="https://github-stats-extended.vercel.app/api?username=happut&amp;hide_rank=true&amp;show_icons=true&amp;hide_title=true&amp;hide_border=true&amp;theme=transparent&amp;text_color=57606a&amp;icon_color=0969da">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=happut&amp;layout=compact&amp;hide_title=true&amp;hide_border=true&amp;theme=transparent&amp;text_color=c9d1d9&amp;icon_color=58a6ff">
+    <img width="54%" alt="Top languages in happut's repositories" src="https://github-stats-extended.vercel.app/api/top-langs/?username=happut&amp;layout=compact&amp;hide_title=true&amp;hide_border=true&amp;theme=transparent&amp;text_color=57606a&amp;icon_color=0969da">
+  </picture>
 </p>
